@@ -17,7 +17,7 @@
 module itson_logo ();
 endmodule
 
-module tt_um_8bitadder (
+module tt_um_itsonlogo (
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs: {DP, g, f, e, d, c, b, a}
     input  wire [7:0] uio_in,   // IOs: Input path (uio_in[3:0] optional manual BCD)
